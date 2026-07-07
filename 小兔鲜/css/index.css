@@ -1,0 +1,477 @@
+.banner {
+    height: 500px;
+}
+
+.banner .wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.banner .pic {
+    display: flex;
+    /* 为了不让banner被挤小 */
+    width: 3720px;
+}
+
+.banner .sidenav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 500px;
+    background-color: rgba(0, 0, 0, 0.42);
+} 
+
+.banner .sidenav dl {
+    display: flex;
+    align-items: center;
+    padding-left: 29px;
+    padding-right: 12px;
+    height: 50px;
+}
+
+.banner .sidenav dl:hover {
+    background-color: #00BE9A;
+}
+
+.banner .sidenav dt {
+    margin-right: 14px;
+}
+
+.banner .sidenav dd {
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+.banner .sidenav dl a {
+    color: #FFF;
+}
+
+.banner .sidenav .iconfont {
+    flex: 1;
+    color: #FFF;
+    text-align: right;
+    font-size: 14px;
+}
+
+.banner .dots {
+    margin-right: 20px;
+}
+
+.banner .dots ol {
+    position: absolute;
+    /* 需要刨掉大圆的半径 */
+    /* bottom: 21px;
+    right: 20px; */
+    bottom: 17px;
+    right: 16px;
+    display: flex;
+}
+
+.banner .dots li {
+    height: 22px;
+    width: 22px;
+    border-radius: 50%;
+    margin-left: 8px;
+}
+
+.banner .dots i {
+    display: block;
+    height: 14px;
+    width: 14px;
+    border-radius: 50%;
+    margin-left: 4px;
+    margin-top: 4px;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* 圆点被选中 active */
+.banner .dots .active {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.banner .dots i {
+    background-color: #FFF;
+}
+
+/* 新鲜好物 */
+/* 公共样式 */
+.title {
+    display: flex;
+    justify-content: space-between;
+    display: flex;
+    height: 42px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.title .left {
+    display: flex;
+}
+
+.title h3 {
+    margin-right: 35px;
+    font-size: 30px;
+}
+
+.title p {
+    margin-top: 16px;
+    color: #A1A1A1;
+}
+
+/* 没有给超链接起类名导致下面应用公共样式的时候出现错误 */
+/* 通过加外边距来使字居中导致下面应用公共样式的时候文字不对齐 */
+/* 通过行高使.right里的文字垂直居中 */
+/* .title .right {
+    margin-top: 10px;
+} */
+.title .right .more {
+    line-height: 42px;
+    color: #A1A1A1;
+}
+
+/* .title .right a {
+    color: #A1A1A1;
+} */
+
+.title .right .iconfont {
+    margin-left: 10px;
+}
+
+.content ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.content .pic {
+    width: 304px;
+    height: 304px;
+}
+
+.content .txt {
+    overflow: hidden;
+    height: 100px;
+    width: 304px;
+    background-color: #EEF9F4;
+    text-align: center;
+}
+
+.content .txt h4 {
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.content .txt span {
+    font-size: 18px;
+    color: #AA2113;
+    margin-bottom: 15px;
+}
+
+.content .txt i {
+    font-size: 22px;
+}
+
+/* 人气推荐 */
+.recommend .txt {
+    background-color: #FFF;
+    padding: 17px 0;
+}
+
+.recommend .txt p {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.recommend .txt span {
+    font-size: 16px;
+    color: #A1A1A1;
+}
+
+/* 热门品牌 */
+.hot {
+    height: 468px;
+    margin-top: 60px;
+    background-color: #F5F5F5;
+}
+
+.hot .wrapper {
+    overflow: hidden;
+    height: 468px;
+}
+
+.hot .title {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.hot .arrow {
+    display: flex;
+    position: absolute;
+    bottom: -28px;
+    right: 0;
+}
+
+.hot .arrow a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+    margin-left: 12px;
+}
+
+.hot .arrow .prev {
+    background-color: #A1A1A1;
+}
+
+.hot .arrow .next {
+    background-color: #00BE9A;
+}
+
+.hot .arrow i {
+    font-size: 14px;
+    color: #FFF;
+}
+
+.hot ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hot .pic {
+    width: 244px;
+    height: 306px;
+    margin-bottom: 40px;
+}
+
+/* 生鲜 */
+.title {
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+
+.title .right {
+    display: flex;
+}
+
+.title .right ul {
+    display: flex;
+    margin-right: 58px;
+}
+
+.title .right li {
+    width: 46px;
+    height: 20px;
+    margin-left: 6px;
+}
+
+.title .right li a {
+    line-height: 42px;
+    padding: 0 7px;
+}
+
+.right li .active {
+    background-color: #00BE9A;
+    color: #FFF;
+}
+
+.bd {
+    display: flex;
+}
+
+.bd .left {
+    width: 248px;
+    height: 610px;
+    /* 也可以用space—between来控制左右盒子的距离 */
+    margin-right: 24px;
+}
+
+.bd .right {
+    width: 968px;
+    height: 610px;
+}
+
+.right ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.bd .right li {
+    position: relative;
+    width: 242px;
+    height: 305px;
+    padding: 10px 21px 0;
+    border: 2px solid #FFF;
+    overflow: hidden;
+}
+
+.bd .right .pic {
+    width: 190px;
+    height: 171px;
+}
+
+.bd .right .info {
+    height: 60px;
+    margin-top: 14px;
+    margin-bottom: 5px;
+    /* 三行字之间距离变小了 */
+    line-height: 19px;
+}
+
+.bd .right span {
+    display: block;
+    margin-top: 7px;
+    color: #AF2F22;
+}
+
+.bd .right i {
+    margin-left: 5px;
+    font-size: 22px;
+}
+
+.bd li .cover {
+    position: absolute;
+    bottom: 0;
+    /* 移到盒子外，鼠标悬停时移回来 */
+    bottom: -86px;
+    left: 0;
+    width: 242px;
+    height: 84px;
+    background-color: #00BE9A;
+    text-align: center;
+    padding: 15px 0;
+    color: #FFF;
+    /* 通过修改不透明度可以使鼠标没有悬停时看不到cover盒子，但后续做鼠标悬停的效果不好 */
+    /* opacity: 0; */
+    transition: all 0.5s;
+}
+
+.bd .cover p:nth-child(1) {
+    font-size: 18px;
+}
+
+.bd .cover :nth-child(2) {
+    width: 120px;
+    /* 要给这个盒子加高 */
+    height: 1px;
+    /* margin-left: 56px;
+    margin-top: 4px;
+    margin-bottom: 6px; */
+    /* 可简写为： */
+    margin: 3px auto 6px;
+    /* 这只是给p这个盒子的加了边框线，要改变p这个盒子的颜色 */
+    /* border: 2px solid rgba(255,255,255,0.11); */
+    background-color: rgba(255, 255, 255, 0.11);
+}
+
+.bd .cover p:nth-child(3) {
+    font-size: 13px;
+}
+
+.bd .cover :nth-child(3) span {
+    display: inline;
+}
+
+.bd .cover :nth-child(3) .iconfont {
+    font-size: 14px;
+    color: #FFF;
+}
+
+.bd li:hover {
+    border: 2px solid #00BE9A;
+}
+
+.bd li:hover .cover {
+    bottom: 0;
+    /* transform: translateY(-85px); */
+    /* opacity: 1; */
+}
+
+/* 最新专题 */
+.topic {
+    margin-bottom: 40px;
+}
+
+.topic .title {
+    margin-top: 100px;
+}
+
+.topic-bd {
+    width: 1239px;
+    height: 355px;
+    /* background-color: pink; */
+}
+
+.topic-bd ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.topic-bd .pic {
+    position: relative;
+    width: 405px;
+    height: 288px;
+}
+
+.topic-bd .pic .cover {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 405px;
+    height: 90px;
+    padding: 0 15px;
+    background-image: linear-gradient(180deg, rgba(137,137,137,0.00) 0%, rgba(0,0,0,0.90) 100%);
+}
+
+.topic-bd .cover .left {
+    
+    color: #FFF;
+    margin-top: 20px;
+    margin-bottom: 14px;
+}
+
+.topic-bd .pic .left h4 {
+    margin-bottom: 6px;
+    font-size: 20px;
+}
+
+.topic-bd .pic .right {
+    width: 79px;
+    height: 25px;
+    margin-top: 35px;
+    margin-bottom: 30px;
+    background-color: #FFF;
+    padding: 0 7px;
+    font-size: 15px;
+    color: #AA2113;
+}
+
+.topic-bd .pic .right span {
+    font-size: 18px;
+}
+
+.topic-bd .txt {
+    display: flex;
+    width: 405px;
+    height: 67px;
+    padding: 25px 15px 26px;
+    font-size: 14px;
+    color: #666;
+}
+
+.topic-bd .txt .left {
+    display: flex;
+    flex: 1;
+}
+
+.topic-bd .txt p {
+    margin-right: 20px;
+}
+
+.topic-bd .txt p:first-child i {
+    color: #AA2113;
+}
+
