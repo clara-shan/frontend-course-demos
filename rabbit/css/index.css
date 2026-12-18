@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 .banner {
     height: 500px;
 }
@@ -9,8 +13,26 @@
 
 .banner .pic {
     display: flex;
-    /* 为了不让banner被挤小 */
-    width: 3720px;
+    /* 两组就是 1240 * 8 = 9920px */
+    width: 9920px;
+    height: 100%;
+    animation: move 9s infinite linear;
+}
+
+.banner img {
+    width: 1240px;
+    height: 100%;
+}
+
+@keyframes move {
+    0% {
+        transform: translate(0);
+    }
+
+    100% {
+        /* 移动一组宽度 */
+        transform: translate(-4960px);
+    }
 }
 
 .banner .sidenav {
@@ -20,7 +42,7 @@
     width: 250px;
     height: 500px;
     background-color: rgba(0, 0, 0, 0.42);
-} 
+}
 
 .banner .sidenav dl {
     display: flex;
@@ -247,8 +269,8 @@
 
 /* 生鲜 */
 .title {
-  margin-top: 60px;
-  margin-bottom: 20px;
+    margin-top: 60px;
+    margin-bottom: 20px;
 }
 
 .title .right {
@@ -261,7 +283,7 @@
 }
 
 .title .right li {
-    width: 46px;
+    width: auto;
     height: 20px;
     margin-left: 6px;
 }
@@ -423,11 +445,11 @@
     width: 405px;
     height: 90px;
     padding: 0 15px;
-    background-image: linear-gradient(180deg, rgba(137,137,137,0.00) 0%, rgba(0,0,0,0.90) 100%);
+    background-image: linear-gradient(180deg, rgba(137, 137, 137, 0.00) 0%, rgba(0, 0, 0, 0.90) 100%);
 }
 
 .topic-bd .cover .left {
-    
+
     color: #FFF;
     margin-top: 20px;
     margin-bottom: 14px;
@@ -475,3 +497,48 @@
     color: #AA2113;
 }
 
+.elevator {
+    position: fixed;
+    left: 50%;
+    top: 280px;
+    z-index: 999;
+    margin-left: 640px;
+    transition: all .5s;
+}
+
+.elevator .elevator-list {
+    width: 60px;
+    height: 360px;
+    background: #fff;
+    float: right;
+    border: 1px solid #f5f5f5;
+    position: relative;
+}
+
+.elevator .elevator-list li {
+    height: 60px;
+    padding: 15px;
+    font-size: 14px;
+}
+
+.elevator .elevator-list li a {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+
+.elevator .elevator-list li a:hover,
+.elevator .elevator-list li a.active {
+    color: #27BA9B;
+}
+
+.elevator .elevator-list li a i {
+    display: block;
+    width: 16px;
+    height: 16px;
+    position: relative;
+    left: 4px;
+    background-position: 8px -106px;
+    font-size: 20px;
+    transform: rotate(-90deg);
+}
