@@ -1,66 +1,66 @@
 /* 版心 */
 .wrapper {
-    width: 1240px;
-    margin: 0 auto;
+  width: 1240px;
+  margin: 0 auto;
 }
 
 /* 快捷导航 */
 .shortcut {
-    height: 52px;
-    /* background-color: pink; */
-    background-color: #333;
+  height: 52px;
+  /* background-color: pink; */
+  background-color: #333;
 }
 
 .shortcut .wrapper {
-    /* background-color: skyblue; */
-    height: 52px;
+  /* background-color: skyblue; */
+  height: 52px;
 }
 
 .shortcut ul {
-    display: flex;
-    justify-content: flex-end;
-    line-height: 52px;
+  display: flex;
+  justify-content: flex-end;
+  line-height: 52px;
 }
 
 .shortcut li a {
-    padding:0 15px;
-    color: #fff;
-    border-right: 1px solid #999;
+  padding: 0 15px;
+  color: #fff;
+  border-right: 1px solid #999;
 }
 
 .shortcut li:last-child a {
-    border-right: 0;
-    padding-right: 0;
+  border-right: 0;
+  padding-right: 0;
 }
 
 .shortcut li .login {
-    color: #5EB69C ;
+  color: #5eb69c;
 }
 
 .shortcut .iconfont {
-    margin-right: 4px;
+  margin-right: 4px;
 }
 
 /* 头部 */
 .header {
-    height: 88px;
-    margin-top: 22px;
-    margin-bottom: 22px;
-    /* background-color: pink; */
+  height: 88px;
+  margin-top: 22px;
+  margin-bottom: 22px;
+  /* background-color: pink; */
 }
 
 .header .wrapper {
-    display: flex;
-    height: 88px;
-    /* background-color: skyblue; */
+  display: flex;
+  height: 88px;
+  /* background-color: skyblue; */
 }
 
 .header .logo {
-    margin-right: 41px;
-    height: 88px;
-    width: 200px;
-    background-image: url(../images/logo.png);
-    font-size: 0;
+  margin-right: 41px;
+  height: 88px;
+  width: 200px;
+  background-image: url(../images/logo.png);
+  font-size: 0;
 }
 
 .header .nav {
@@ -82,183 +82,182 @@
 }
 
 .header .nav li a:hover {
-  border-bottom: 2px solid #5EB69C;
-  color: #5EB69C;
+  border-bottom: 2px solid #5eb69c;
+  color: #5eb69c;
 }
 
 .header .search {
-    display: flex;
-    height: 34px;
-    width: 170px;
-    margin-top: 33px;
-    margin-right: 45px;
-    border-bottom: 2px solid #F4F4F4 ;
-    /* background-color: pink; */
+  display: flex;
+  height: 34px;
+  width: 170px;
+  margin-top: 33px;
+  margin-right: 45px;
+  border-bottom: 2px solid #f4f4f4;
+  /* background-color: pink; */
 }
 
 .header .search .iconfont {
-    margin-right: 8px;
-    font-size: 20px;
-    color: #CCC;
+  margin-right: 8px;
+  font-size: 20px;
+  color: #ccc;
 }
 
 .header .search input::placeholder {
-    color: #CCC;
+  color: #ccc;
 }
 
 .cart {
-    position: relative;
-    margin-top: 32px;
+  position: relative;
+  margin-top: 32px;
 }
 
 .cart .iconfont {
-    font-size: 24px;
+  font-size: 24px;
 }
 
 .cart i {
-    position: absolute;
-    top: 1px;
-    left: 15px;
-    width: 20px;
-    height: 15px;
-    background-color: #E26237;
-    border-radius: 7.5px;
-    font-size: 14px;
-    color: #FFFEFE;
-    text-align: center;
-    line-height: 15px;
+  position: absolute;
+  top: 1px;
+  left: 15px;
+  width: 20px;
+  height: 15px;
+  background-color: #e26237;
+  border-radius: 7.5px;
+  font-size: 14px;
+  color: #fffefe;
+  text-align: center;
+  line-height: 15px;
 }
 
 /* 底部 */
-.fotter {
-    height: 582px;
-    background-color: #F5F5F5;
+.footer {
+  height: 582px;
+  background-color: #f5f5f5;
 }
 
 /* 服务 */
-.fotter .service {
-    padding: 60px 0;
-    width: 1240px;
-    height: 178px;
-    border-bottom: 1px solid #E8E8E8;
-    /* 后面直接设置help区域的padding就行 */
-    /* margin-bottom: 60px; */
+.footer .service {
+  padding: 60px 0;
+  width: 1240px;
+  height: 178px;
+  border-bottom: 1px solid #e8e8e8;
+  /* 后面直接设置help区域的padding就行 */
+  /* margin-bottom: 60px; */
 }
 
-.fotter .service ul {
-    display: flex;
-    justify-content: space-evenly;
+.footer .service ul {
+  display: flex;
+  justify-content: space-evenly;
 }
 
-.fotter .service li {
-    display: flex;
-    height: 58px;
-    width: 190px;
-    /* 直接用justiffy-content:space-evenly */
-    /* margin-right: 96px; */
+.footer .service li {
+  display: flex;
+  height: 58px;
+  width: 190px;
+  /* 直接用justiffy-content:space-evenly */
+  /* margin-right: 96px; */
 }
 
-.fotter .service li h5 {
-    margin-right: 20px;
-    height: 58px;
-    width: 58px;
-    background-image: url(../images/sprite.png);
+.footer .service li h5 {
+  margin-right: 20px;
+  height: 58px;
+  width: 58px;
+  background-image: url(../images/sprite.png);
 }
 
-.fotter .service li p {
-    font-size: 28px;
-    line-height: 58px;
+.footer .service li p {
+  font-size: 28px;
+  line-height: 58px;
 }
 
-.fotter .service li:nth-child(2) h5 {
-    /* 让精灵图向上移动得到换图片的效果，取负数坐标为background-position属性值 */
-    background-position: 0 -58px;
+.footer .service li:nth-child(2) h5 {
+  /* 让精灵图向上移动得到换图片的效果，取负数坐标为background-position属性值 */
+  background-position: 0 -58px;
 }
 
-.fotter .service li:nth-child(3) h5 {
-    background-position: 0 -116px;
+.footer .service li:nth-child(3) h5 {
+  background-position: 0 -116px;
 }
 
-.fotter .service li:last-child h5 {
-    background-position: 0 -174px;
+.footer .service li:last-child h5 {
+  background-position: 0 -174px;
 }
 
 /* 帮助中心 */
-.fotter .help {
-    display: flex;
-    justify-content: space-between;
-    /* 固定help区域的高度，使这个区域内容增加时不会影响到版权部分的内容 */
-    height: 302px;
-    padding-top: 60px;
+.footer .help {
+  display: flex;
+  justify-content: space-between;
+  /* 固定help区域的高度，使这个区域内容增加时不会影响到版权部分的内容 */
+  height: 302px;
+  padding-top: 60px;
 }
 
 /* left */
-.fotter .help .left {
-    display: flex;
+.footer .help .left {
+  display: flex;
 }
 
-.fotter .help dl {
-    margin-right: 84px;
+.footer .help dl {
+  margin-right: 84px;
 }
 
 .help .left dl:last-child {
   margin-right: 0;
 }
 
-.fotter .help dt {
-    margin-bottom: 30px;
-    font-size: 18px;
+.footer .help dt {
+  margin-bottom: 30px;
+  font-size: 18px;
 }
 
-.fotter .help dd {
-    margin-bottom: 10px;
+.footer .help dd {
+  margin-bottom: 10px;
 }
 
-.fotter .help dd a {
-    color: #969696;
+.footer .help dd a {
+  color: #969696;
 }
 
-.fotter .help .iconfont {
-    margin-left: 5px;
-    color: #5EB69C;
+.footer .help .iconfont {
+  margin-left: 5px;
+  color: #5eb69c;
 }
 
 /* right */
-.fotter .help .right {
-    display: flex;
+.footer .help .right {
+  display: flex;
 }
 
-.fotter .help .right ul {
-    display: flex;
+.footer .help .right ul {
+  display: flex;
 }
 
-.fotter .help .right li:first-child {
-    margin-right: 55px;
+.footer .help .right li:first-child {
+  margin-right: 55px;
 }
 
-.fotter .help .right .pic {
-    height: 120px;
-    width: 120px;
-    margin-bottom: 10px;
+.footer .help .right .pic {
+  height: 120px;
+  width: 120px;
+  margin-bottom: 10px;
 }
 
-.fotter .help .right p {
-    text-align: center;
-    color: #969696;
+.footer .help .right p {
+  text-align: center;
+  color: #969696;
 }
 
-.fotter .copyright {
-    text-align: center;
-    color: #A1A1A1;
+.footer .copyright {
+  text-align: center;
+  color: #a1a1a1;
 }
 
-.fotter .copyright a {
-    padding-left: 10px;
-    padding-right: 10px;
-    color: #A1A1A1;
+.footer .copyright a {
+  padding-left: 10px;
+  padding-right: 10px;
+  color: #a1a1a1;
 }
 
-.fotter .copyright p {
-    margin-top: 10px;
+.footer .copyright p {
+  margin-top: 10px;
 }
-
